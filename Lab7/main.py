@@ -1,4 +1,5 @@
 from datetime import date, timedelta
+from time import sleep
 from Currency import Rate
 
 class Date:
@@ -72,7 +73,7 @@ print('После изменения дня:', first.year, first.month, first.da
 
 def show(label, method, *args):
     print(label, method(*args))
-    sleep(1.1)  # Пауза между запросами к сайту
+    # sleep(1.1)  # Пауза между запросами к сайту
 
 
 rate = Rate()
