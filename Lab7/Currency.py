@@ -106,5 +106,5 @@ class Rate:
             return 'Error'
 
         rate = rates[currency]
-        return amount * rate['Nominal'] / rate['Value']
+        return amount / (rate['Value'] / rate['Nominal'])
         
