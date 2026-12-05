@@ -1,0 +1,6 @@
+Billie Jean;Michael Jackson;1983;294;Pop
+Smells Like Teen Spirit;Nirvana;1991;301;Rock
+Rolling in the Deep;Adele;2010;228;Pop
+Dancing Queen;ABBA;1976;231;Pop
+Wonderwall;Oasis;1995;258;Rock
+Like a Prayer;Madonna;1989;340;Pop
